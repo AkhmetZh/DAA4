@@ -1,0 +1,65 @@
+=== Smart City Scheduling Results ===
+
+-- data/tasks_small1.json --
+SCC count: 4
+Topo order: [C3, C2, C1, C0]
+Shortest from C3: {C3=0.0, C0=Infinity, C1=Infinity, C2=Infinity}
+Longest from C3: {C3=0.0, C0=-Infinity, C1=-Infinity, C2=-Infinity}
+DFS=5, Edges=6, SCC=4, KahnOps=4, Relax=0, Time=7,506ms
+
+-- data/tasks_small2.json --
+SCC count: 4
+Topo order: [C3, C2, C0, C1]
+Shortest from C3: {C3=0.0, C0=2.0, C1=2.0, C2=1.0}
+Longest from C3: {C3=0.0, C0=2.0, C1=2.0, C2=1.0}
+DFS=5, Edges=6, SCC=4, KahnOps=4, Relax=6, Time=0,214ms
+
+-- data/tasks_small3.json --
+SCC count: 7
+Topo order: [C5, C6, C2, C3, C4, C1, C0]
+Shortest from C5: {C3=1.0, C4=1.0, C5=0.0, C0=Infinity, C1=Infinity, C2=Infinity}
+Longest from C5: {C3=1.0, C4=1.0, C5=0.0, C0=-Infinity, C1=-Infinity, C2=-Infinity}
+DFS=8, Edges=7, SCC=7, KahnOps=7, Relax=4, Time=0,312ms
+
+-- data/tasks_medium1.json --
+SCC count: 7
+Topo order: [C4, C5, C6, C3, C2, C0, C1]
+Shortest from C4: {C3=1.0, C4=0.0, C5=Infinity, C6=Infinity, C0=1.0, C1=1.0, C2=2.0}
+Longest from C4: {C3=1.0, C4=0.0, C5=-Infinity, C6=-Infinity, C0=2.0, C1=2.0, C2=2.0}
+DFS=13, Edges=20, SCC=7, KahnOps=7, Relax=12, Time=0,689ms
+
+-- data/tasks_medium2.json --
+SCC count: 9
+Topo order: [C5, C7, C8, C6, C4, C3, C1, C2, C0]
+Shortest from C5: {C3=2.0, C4=1.0, C5=0.0, C6=Infinity, C7=Infinity, C8=Infinity, C0=2.0, C1=2.0, C2=2.0}
+Longest from C5: {C3=2.0, C4=1.0, C5=0.0, C6=-Infinity, C7=-Infinity, C8=-Infinity, C0=2.0, C1=2.0, C2=2.0}
+DFS=16, Edges=26, SCC=9, KahnOps=9, Relax=10, Time=0,364ms
+
+-- data/tasks_medium3.json --
+SCC count: 10
+Topo order: [C4, C7, C8, C9, C6, C3, C5, C2, C0, C1]
+Shortest from C4: {C3=1.0, C4=0.0, C5=Infinity, C6=Infinity, C7=Infinity, C8=Infinity, C9=Infinity, C0=1.0, C1=3.0, C2=2.0}
+Longest from C4: {C3=1.0, C4=0.0, C5=-Infinity, C6=-Infinity, C7=-Infinity, C8=-Infinity, C9=-Infinity, C0=1.0, C1=3.0, C2=2.0}
+DFS=12, Edges=17, SCC=10, KahnOps=10, Relax=8, Time=0,349ms
+
+-- data/tasks_large1.json --
+SCC count: 1
+Topo order: [C0]
+Shortest from C0: {C0=0.0}
+Longest from C0: {C0=0.0}
+DFS=33, Edges=168, SCC=1, KahnOps=1, Relax=0, Time=0,359ms
+
+-- data/tasks_large2.json --
+SCC count: 1
+Topo order: [C0]
+Shortest from C0: {C0=0.0}
+Longest from C0: {C0=0.0}
+DFS=49, Edges=371, SCC=1, KahnOps=1, Relax=0, Time=0,439ms
+
+-- data/tasks_large3.json --
+SCC count: 2
+Topo order: [C1, C0]
+Shortest from C1: {C0=1.0, C1=0.0}
+Longest from C1: {C0=1.0, C1=0.0}
+DFS=39, Edges=233, SCC=2, KahnOps=2, Relax=2, Time=0,337ms
+
